@@ -1,0 +1,198 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #006400; /* Verde Futebol */
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Layout Principal com Grid */
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card-noticia {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card-noticia img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.placar {
+    background: #fff;
+    padding: 10px;
+    text-align: center;
+    border-left: 5px solid #006400;
+    margin-top: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Estilo da Tabela */
+.classificacao {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #006400;
+    color: white;
+}
+
+/* Estilo dos Jogadores */
+.elenco {
+    grid-column: 1 / -1; /* Faz a seção ocupar a largura toda no grid */
+    margin-top: 20px;
+}
+
+.grid-jogadores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.card-jogador {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    border-bottom: 4px solid #006400;
+}
+
+.foto-placeholder {
+    width: 80px;
+    height: 80px;
+    background: #ccc;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #666;
+}
+
+/* Galeria de Fotos */
+.galeria {
+    grid-column: 1 / -1;
+    margin-top: 30px;
+}
+
+.fotos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+.foto-item {
+    height: 150px;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+
+.foto-item:hover {
+    transform: scale(1.05);
+    background: #ccc;
+}
+
+/* Formulário de Sócio */
+.socio {
+    grid-column: 1 / -1;
+    background-color: #006400;
+    color: white;
+    padding: 40px 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.formulario-container form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 20px auto 0;
+    gap: 10px;
+}
+
+.formulario-container input, 
+.formulario-container select, 
+.formulario-container button {
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+}
+
+.formulario-container button {
+    background-color: #ffcc00; /* Amarelo destaque */
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulario-container button:hover {
+    background-color: #e6b800;
+}

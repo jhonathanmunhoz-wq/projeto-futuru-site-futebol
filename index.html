@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site de Futebol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Arena Futebol</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Notícias</a></li>
+                <li><a href="#">Resultados</a></li>
+                <li><a href="#">Times</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção de Destaque -->
+        <section class="noticias">
+            <h2>Últimas Notícias</h2>
+            <div class="card-noticia">
+                <img src="agf20260201262-676x450.jpg" alt="Jogo de ontem">
+                <h3>Título da Notícia: corinthians campeão da super copa do brasil!</h3>
+                <p>O time do povo derrotou o mengão...</p>
+            </div>
+        </section>
+
+        <!-- Seção de Resultados -->
+        <aside class="resultados">
+            <h2>Últimos Resultados</h2>
+            <div class="placar">
+                <span>corinthians</span> <strong>2 x 0</strong> <span>flamengo</span>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Arena FC - Todos os direitos reservados.</p>
+    </footer>
+
+<!-- Seção da Tabela de Classificação -->
+<section class="classificacao">
+    <h2>campeão das competições</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Pos</th>
+                <th>Clube</th>
+                <th>P</th>
+                <th>V</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1º</td>
+                <td>Arena FC</td>
+                <td>12</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>2º</td>
+                <td>Goleada FC</td>
+                <td>10</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>3º</td>
+                <td>Drible United</td>
+                <td>7</td>
+                <td>2</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- Seção de Elenco (Jogadores) -->
+<section class="elenco">
+    <h2>Nossos Craques</h2>
+    <div class="grid-jogadores">
+        <div class="card-jogador">
+            <div class="foto-placeholder">FOTO</div>
+            <h4>yuri alberto</h4>
+            <p>Atacante - Camisa 9</p>
+        </div>
+        <div class="card-jogador">
+            <div class="foto-placeholder">FOTO</div>
+            <h4>hugo souza</h4>
+            <p>Goleiro - Camisa 1</p>
+        </div>
+    </div>
+</section>
+
+<!-- Seção Galeria de Fotos -->
+<section class="galeria">
+    <h2>Galeria do Estádio</h2>
+    <div class="fotos-container">
+    </div>
+</section>
+
+<!-- Seção de Cadastro de Sócio -->
+<section class="socio">
+    <div class="formulario-container">
+        <h2>Seja Sócio Torcedor</h2>
+        <p>Ajude seu time e ganhe benefícios exclusivos!</p>
+        <form action="#">
+            <input type="text" placeholder="Arena Futebol" required>
+            <input type="email" placeholder="futebolarena2026.gmail.com" required>
+            <select>
+                <option value="bronze">Plano Bronze - R$ 19,90</option>
+                <option value="prata">Plano Prata - R$ 49,90</option>
+                <option value="ouro">Plano Ouro - R$ 99,90</option>
+            </select>
+            <button type="submit">Quero me associar!</button>
+        </form>
+    </div>
+</section>
+
+</body>
+</html>
